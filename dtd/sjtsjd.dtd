@@ -1,0 +1,41 @@
+<!-- Dictionary root -->
+<!ELEMENT r (e+)>
+<!ATTLIST r
+    xml:lang CDATA #REQUIRED
+>
+
+<!-- Dictionary entry -->
+<!ELEMENT e (lg, mg)>
+
+<!-- Lemma group -->
+<!ELEMENT lg (l, orth)>
+
+<!-- Lemma -->
+<!ELEMENT l (#PCDATA)>
+<!ATTLIST l
+    pos CDATA #REQUIRED
+>
+
+<!-- Orthography -->
+<!ELEMENT orth (variant)>
+
+<!-- Variant -->
+<!ELEMENT variant (#PCDATA)>
+<!ATTLIST variant
+    type CDATA #REQUIRED
+>
+
+<!-- Meaning group -->
+<!ELEMENT mg (tg)>
+
+<!-- Translation group -->
+<!ELEMENT tg (t)>
+<!ATTLIST tg
+    xml:lang CDATA #REQUIRED
+>
+
+<!-- Translation -->
+<!ELEMENT t (#PCDATA)>
+<!ATTLIST t
+    pos CDATA #REQUIRED
+>
